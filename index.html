@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saicharan Blog - Exploring ISRO</title>
+    <meta name="description" content="A space-themed blog dedicated to the Indian Space Research Organisation (ISRO) and its modern marvels.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#home">Saicharan<span>Blog</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-content fade-in">
+                <h1 class="hero-title">Saicharan Blog</h1>
+                <p class="hero-subtitle">Exploring ISRO and India's Space Journey</p>
+                <a href="#blog" class="cta-button">Explore Missions</a>
+            </div>
+        </section>
+
+        <section id="about" class="section fade-in-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About The Journey</h2>
+                    <p>Understanding the visionaries looking at the stars</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="icon">🚀</div>
+                        <h3>About ISRO</h3>
+                        <p>The Indian Space Research Organisation (ISRO) is the national space agency of India, headquartered in Bengaluru. Known for its cost-effective space missions, ISRO has achieved remarkable feats in space exploration.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="icon">💻</div>
+                        <h3>The Creator</h3>
+                        <p>Hi, I'm Saicharan. I created this blog to share awe-inspiring stories of India's space odyssey and compile beautiful imagery from the final frontier into a modern, aesthetic web experience.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="icon">🌟</div>
+                        <h3>Our Purpose</h3>
+                        <p>To deliver an engaging, visually stunning, and highly responsive platform where space enthusiasts can find brief yet impactful insights about ongoing and future celestial ambitions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="section bg-alt fade-in-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Mission Highlights</h2>
+                    <p>Key achievements from the Indian Space Research Organisation</p>
+                </div>
+                
+                <div class="blog-grid">
+                    <!-- Card 1 -->
+                    <article class="blog-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Rocket Launch" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3>Introduction to ISRO</h3>
+                            <p class="summary">Established in 1969, ISRO superseded the precursor INCOSPAR. Its vision is to harness space technology for national development while pursuing planetary exploration.</p>
+                            <button class="read-more-btn">Read More</button>
+                            <div class="expanded-content">
+                                <p>With launch vehicles like PSLV and GSLV, ISRO has launched hundreds of indigenous and foreign satellites, earning a global reputation for reliability and cost-efficiency.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="blog-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1522030299830-16b8d3d049fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Lunar Surface" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3>Chandrayaan-3 Success</h3>
+                            <p class="summary">In August 2023, India made history by becoming the first country to land a spacecraft near the lunar south pole successfully, demonstrating precise soft-landing capabilities.</p>
+                            <button class="read-more-btn">Read More</button>
+                            <div class="expanded-content">
+                                <p>The Pragyan rover conducted critical experiments discovering elements like sulfur on the lunar surface, significantly advancing our understanding of the Moon's composition.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="blog-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mars Surface" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3>Mars Orbiter Mission</h3>
+                            <p class="summary">Mangalyaan marked India's first interplanetary mission. ISRO achieved martian orbit insertion on its very first attempt, making it a monumental success.</p>
+                            <button class="read-more-btn">Read More</button>
+                            <div class="expanded-content">
+                                <p>At a phenomenal fraction of the cost of corresponding Western missions, the orbiter spent years analyzing Mars' atmosphere and topology.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="blog-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Earth from Space" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3>Future Missions</h3>
+                            <p class="summary">From the human spaceflight program Gaganyaan to the solar mission Aditya-L1, ISRO continues to push the boundaries of technology and scientific discovery.</p>
+                            <button class="read-more-btn">Read More</button>
+                            <div class="expanded-content">
+                                <p>Upcoming focus areas also include returning samples from celestial bodies and deep space observatories, inspiring the next generation.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section fade-in-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get in Touch</h2>
+                    <p>Have questions or thoughts to share? Reach out!</p>
+                </div>
+                <div class="contact-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" aria-label="Send Message">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Saicharan Blog. Exploring the stars.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
